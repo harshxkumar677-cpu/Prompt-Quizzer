@@ -1,8 +1,3 @@
-# Prompt-Quizzer
-<<<<<<< HEAD
-# Prompt-Quizzer
-=======
-
 # Prompt Quizzer - A Quiz Game
 
 ## Description
@@ -46,4 +41,3 @@ Output: Correct!
 
 ## Final Output
 Quiz Over! Your final score is 5 out of 5.
->>>>>>> 8607d01 (Prompt Quizzer Assignment)
